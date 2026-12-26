@@ -126,6 +126,10 @@ scripts/publish.sh 1.2 "What is new"           # add --dry-run to stop before pu
 - It never replaces text in the usual terminals, because a pasted line can run there. The result is offered for copying.
 - A server on another computer can be used over plain `http://` when it needs no key. Others on that network can then read the text, so do that only in a network you trust.
 
+## Ideas and bugs
+
+Ideas and bugs: [open an issue](https://github.com/stackoverworld/m8-write/issues/new/choose). Pull requests are by invitation.
+
 Found a security problem? Please report it privately: Security → Report a vulnerability on GitHub.
 
 ## Limits
