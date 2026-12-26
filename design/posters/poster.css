@@ -1,0 +1,22 @@
+@font-face { font-family: Geologica; src: url(/geologica.woff2); font-weight: 100 900; }
+* { box-sizing: border-box; margin: 0; }
+body { width: 100vw; height: 100vh; overflow: hidden; position: relative; font-family: Geologica; color: #07163a; background: #1ac7c9; }
+.layer { position: absolute; inset: 0; }
+.water { background: linear-gradient(#5fe0dc, #1ac7c9 55%); }
+.paper { background: #fff; }
+svg.sea { position: absolute; left: 0; bottom: 0; width: 100%; height: 40%; }
+.calm { position: absolute; inset: auto 0 0; height: 27%; background: linear-gradient(#e3f7f7 0 34%, #c9eef0 0 67%, #a9e2e7 0); }
+.words { position: absolute; font-weight: 700; line-height: 1.07; letter-spacing: -.045em; white-space: nowrap; }
+.words span { display: block; }
+.words em, .words i { font-style: normal; display: inline-block; position: relative; white-space: pre; }
+em::after { content: ""; position: absolute; left: 0; right: .04em; bottom: -.02em; }
+.water em::after { height: .13em; background: center/.36em 100% repeat-x url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 13' preserveAspectRatio='none'%3E%3Cpath d='M-36 6.5C-30 0 -24 0 -18 6.5S-6 13 0 6.5 12 0 18 6.5 30 13 36 6.5 48 0 54 6.5' fill='none' stroke='%23d3203a' stroke-width='4.5'/%3E%3C/svg%3E"); }
+.paper em::after { height: .05em; border-radius: 1em; background: #1ac7c9; }
+.ring { position: absolute; border-radius: 50%; box-shadow: inset 0 0 0 .2vmin #ffffffe6, inset 0 0 0 1.3vmin #ffffff59, inset 1.4vmin 2vmin 4vmin #0a4fa838, inset -1.6vmin -2.2vmin 5vmin #1ac7c980, 0 4vmin 9vmin -2vmin #07163a99, 0 0 0 1px #0a4fa82e; }
+.foot { position: absolute; display: flex; align-items: center; font-weight: 640; letter-spacing: -.02em; color: #fff; white-space: nowrap; }
+.foot img { background: #fff; border-radius: 50%; }
+.foot small { font-weight: 450; letter-spacing: 0; margin-left: auto; }
+.keys { position: absolute; display: flex; gap: .16em; }
+.key { width: 1.5em; height: 1.3em; border-radius: .28em; display: grid; place-items: center; align-content: center; font-weight: 600; background: linear-gradient(#fff, #e6f4f6); box-shadow: inset 0 .02em 0 #fff, 0 .1em 0 #9fc9d3, 0 .24em .35em -.1em #07163a80; }
+.key b { font-size: .5em; line-height: 1; } .key u { text-decoration: none; font-size: .27em; font-weight: 500; line-height: 1.6; }
+.key + .key { transform: translateY(.08em); box-shadow: 0 .02em 0 #9fc9d3, 0 .08em .12em -.04em #07163a80; background: linear-gradient(#d9f7f6, #bdeef0); }

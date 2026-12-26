@@ -1,0 +1,10 @@
+{
+  // Only files and no script, so Cloudflare never bills a request to this project. Keep "main" and "cache" out of it.
+  "name": "m8-write",
+  "compatibility_date": "2026-12-01",
+  // Installed copies look for updates at this address, so it can never change.
+  "routes": [{ "pattern": "write.moiseencov.com", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": { "directory": "../build/site" }
+}

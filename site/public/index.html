@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>M8 Write: tap Control twice, your text fixes itself</title>
+<meta name="description" content="A free, open-source Mac app that fixes, rewrites and translates the text you select, in any app. No account, no trial, no server.">
+<meta name="theme-color" content="#1ac7c9">
+<link rel="canonical" href="https://write.moiseencov.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://write.moiseencov.com/">
+<meta property="og:title" content="M8 Write">
+<meta property="og:description" content="Tap Control twice. Your text fixes itself. A free, open-source Mac app.">
+<meta property="og:image" content="https://write.moiseencov.com/img/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="preload" href="/geologica.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css">
+<script src="/site.js" defer></script>
+</head>
+<body>
+
+<header>
+  <a class="name" href="/"><img src="/logo.svg" alt="" width="34" height="34">M8 Write</a>
+  <a class="quiet" href="https://github.com/stackoverworld/m8-write">Source on GitHub</a>
+</header>
+
+<main>
+<section class="hero" id="hero">
+  <div class="water" aria-hidden="true">
+    <svg class="sea" viewBox="0 0 2880 300" preserveAspectRatio="none"><path/><path/><path/></svg>
+    <p class="words" id="wrong"></p>
+  </div>
+  <div class="paper" id="paper">
+    <i class="calm" aria-hidden="true"></i>
+    <h1 class="words" id="right" aria-label="Tap Control twice. Your text fixes itself.">Tap Control twice. Your text fixes itself.</h1>
+  </div>
+  <div class="ring" id="ring" aria-hidden="true"></div>
+  <div class="dock">
+    <div class="pill" id="pill" role="status"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="wave" d="M4 12c1.6-6 3.2-6 4.8 0s3.200 6 4.800 0 3.200-3 6.400 0"/><path class="check" d="M5 12.500l4.500 4.500L19 7.500"/></svg><span></span></div>
+    <button class="keys" id="keys" type="button">
+      <span class="key"><b>⌃</b>control</span><span class="key"><b>⌃</b>control</span>
+      <span class="say" id="say">Tap Control twice, here too</span>
+    </button>
+    <p>M8 Write is a free Mac app. Select text anywhere, tap <kbd>⌃</kbd> twice, and the mistakes are gone. No window to open, nothing to paste.</p>
+    <a class="get" href="https://write.moiseencov.com/download">Download for Mac<small>Free, version <!--version--></small></a>
+  </div>
+</section>
+
+<section class="more">
+  <div class="shots">
+    <h2>Fixing is the quick part. Hold the second tap for the rest.</h2>
+    <figure class="tall">
+      <img src="/img/list.webp" width="1086" height="982" alt="The command list with Fix Text, Grammar Only, Improve Writing, Make Shorter, Professional, Friendly, Simplify, Translate, Summarize and Bullet Points" loading="lazy">
+      <figcaption><b>Pick a command or type your own</b> “Make it warmer” works, and so does “answer in Spanish”. Save the ones you like with a shortcut.</figcaption>
+    </figure>
+    <figure>
+      <img src="/img/replies.webp" width="1086" height="508" alt="Three suggested replies to a message" loading="lazy">
+      <figcaption><b>Get a reply that fits the conversation</b> With nothing selected, it can read the window in front of you and offer three answers. It looks only when you ask.</figcaption>
+    </figure>
+    <figure class="wide">
+      <img src="/img/compare.webp" width="1726" height="472" alt="The same text fixed by two models side by side, with every change marked" loading="lazy">
+      <figcaption><b>See every change, and get a second opinion</b> Press <kbd>⌘K</kbd> to send the same text to another model and keep the better answer.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="where">
+  <h2>There is no M8&nbsp;Write server.</h2>
+  <p class="lead">M8 Write sends your text to the model you choose and nowhere else. The app asks this site for one thing only: whether there is an update.</p>
+  <dl>
+    <div>
+      <dt>Models on your Mac</dt>
+      <dd class="logos"><img src="/logos/gemma.svg" alt="Gemma"><img src="/logos/qwen.svg" alt="Qwen"><img src="/logos/ollama.svg" alt="Ollama"><img src="/logos/lmstudio.svg" alt="LM Studio"></dd>
+      <dd>Gemma and Qwen download in one click. Apple Intelligence, Ollama and LM Studio work too. With a model on your Mac, the text never leaves it.</dd>
+    </div>
+    <div>
+      <dt>Tools you are signed in to</dt>
+      <dd class="logos"><img src="/logos/claude.svg" alt="Claude Code"><img src="/logos/openai.svg" alt="Codex"><img src="/logos/gemini.svg" alt="Gemini"><img src="/logos/grok.svg" alt="Grok"></dd>
+      <dd>If you have Claude Code, Codex, Antigravity or Grok CLI, M8 Write starts that same tool, with your own sign-in and your own limits.</dd>
+    </div>
+    <div>
+      <dt>Your own API key</dt>
+      <dd class="logos"><img src="/logos/openai.svg" alt="OpenAI"><img src="/logos/mistral.svg" alt="Mistral"><img src="/logos/deepseek.svg" alt="DeepSeek"><img src="/logos/openrouter.svg" alt="OpenRouter"></dd>
+      <dd>Eight providers, or any server that speaks the OpenAI format. The key stays in your Mac’s Keychain.</dd>
+    </div>
+  </dl>
+</section>
+
+<section class="start" id="start">
+  <div>
+    <h2>Free, and the code is open.</h2>
+    <p class="lead">No account, no trial, no telemetry. Read the code, change it, or build it yourself. MIT license.</p>
+    <p class="act"><a class="get" href="https://write.moiseencov.com/download">Download for Mac<small>Free, version <!--version--></small></a><a class="quiet" href="https://github.com/stackoverworld/m8-write">Source on GitHub</a></p>
+    <p class="need">Needs macOS 26 or later and an Apple silicon Mac.</p>
+  </div>
+  <ol>
+    <li><b>Move M8 Write to Applications and open it</b></li>
+    <li><b>macOS stops it the first time</b> Apple checks only apps from paid developer accounts, and this one has none yet. Go to System Settings, Privacy &amp; Security, scroll down and click Open Anyway.</li>
+    <li><b>Allow Accessibility</b> That is how it reads your selected text and puts the fixed one back.</li>
+    <li><b>Select something and tap <kbd>⌃</kbd> twice</b></li>
+  </ol>
+</section>
+</main>
+
+<footer>
+  <p>Made by <a href="https://moiseencov.com">Dani Moiseencov</a>. Say it “mate write”.</p>
+  <p>Logos belong to their owners. M8 Write is not affiliated with them.</p>
+</footer>
+</body>
+</html>
